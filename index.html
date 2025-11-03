@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Пілатес Студія «Forum» — Запис на заняття</title>
+  <meta name="description" content="Пілатес студія 'Forum' — індивідуальні та групові заняття, розклад, тренери та запис онлайн." />
+  <!-- Google Analytics placeholder: замініть GA_MEASUREMENT_ID на ваш ідентифікатор -->
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'GA_MEASUREMENT_ID');
+  </script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="logo">Forum Pilates</div>
+      <div class="nav-links">
+        <a href="#about">Про нас</a>
+        <a href="#services">Послуги</a>
+        <a href="#schedule">Розклад</a>
+        <a href="#trainers">Тренери</a>
+        <a href="#contacts">Контакти</a>
+      </div>
+      <a class="btn" href="#booking">Записатися</a>
+    </nav>
+
+    <div class="hero-content">
+      <h1>Пілатес для тіла і балансу</h1>
+      <p>Індивідуальні та групові заняття. Здоровʼя спини, корекція постави, гнучкість.</p>
+      <a class="btn primary" href="#booking">Записатися на пробне заняття — 1 гривня</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="container card">
+      <h2>Про нас</h2>
+      <p>Студія «Forum» — професійні інструктори, малі групи (до 8 осіб), сучасне обладнання та індивідуальний підхід. Наші методики підходять початківцям і досвідченим клієнтам.</p>
+    </section>
+
+    <section id="services" class="container">
+      <h2>Послуги</h2>
+      <div class="grid">
+        <article class="service">
+          <h3>Групові заняття</h3>
+          <p>Заняття 45 хв — робота над поставою, диханням та контролем рухів.</p>
+        </article>
+        <article class="service">
+          <h3>Індивідуальні тренування</h3>
+          <p>Персональна програма, лікувальний пілатес та реабілітація.</p>
+        </article>
+        <article class="service">
+          <h3>Онлайн-програми</h3>
+          <p>Записані тренування та живі сесії для роботи вдома.</p>
+        </article>
+        <article class="service">
+          <h3>Пакети для початківців</h3>
+          <p>Пробне заняття, 4 тренування зі знижкою та інструктаж по домашнім вправам.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="schedule" class="container card">
+      <h2>Розклад</h2>
+      <table class="schedule">
+        <thead><tr><th>День</th><th>09:00</th><th>18:00</th><th>19:30</th></tr></thead>
+        <tbody>
+          <tr><td>Понеділок</td><td>Група A</td><td>Інтенсив</td><td>Відновлення</td></tr>
+          <tr><td>Середа</td><td>Ранковий потік</td><td>Група B</td><td>Індивідуально</td></tr>
+          <tr><td>Пʼятниця</td><td>Ранок: розтяжка</td><td>Група C</td><td>Мат-тренування</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="trainers" class="container">
+      <h2>Тренери</h2>
+      <div class="trainers grid">
+        <div class="trainer card">
+          <div class="avatar">А</div>
+          <h3>Анна Коваль</h3>
+          <p>Сертифікований інструктор Mat Pilates, 7 років досвіду.</p>
+        </div>
+        <div class="trainer card">
+          <div class="avatar">І</div>
+          <h3>Ігор Петренко</h3>
+          <p>Реабілітаційний пілатес, робота зі спиною.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="container card">
+      <h2>Відгуки</h2>
+      <blockquote>"Після 3 місяців моє тіло стало сильнішим, а спина — без болю." — Марія</blockquote>
+    </section>
+
+    <section id="booking" class="container booking card">
+      <h2>Записатися</h2>
+      <form id="booking-form" onsubmit="return fakeSubmit(event)">
+        <label>Ім'я<br/><input name="name" required></label>
+        <label>Телефон або email<br/><input name="contact" required></label>
+        <label>Переважний час<br/><select name="time"><option>09:00</option><option>18:00</option><option>19:30</option></select></label>
+        <button class="btn primary" type="submit">Відправити</button>
+        <p class="muted">* Ця форма не відправляє дані на сервер — приклад для демонстрації.</p>
+      </form>
+    </section>
+
+    <section id="contacts" class="container card">
+      <h2>Контакти</h2>
+      <p>Адреса: місто, вулиця, 12</p>
+      <p>Телефон: +380 99 000 0000</p>
+      <p>Email: info@laguna-pilates.example</p>
+      <div class="map-placeholder">Карта (можна вставити iframe Google Maps)</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Пілатес Студія «Forum» — Всі права захищені</p>
+    <div class="socials">
+      <a href="#">Instagram</a> · <a href="#">Facebook</a>
+    </div>
+  </footer>
+
+<script>
+function fakeSubmit(e){
+  e.preventDefault();
+  alert('Дякуємо! Ваш запит прийнято. (форма демонстраційна)');
+  return false;
+}
+</script>
+
+</body>
+</html>

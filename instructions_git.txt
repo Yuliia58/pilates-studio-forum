@@ -1,0 +1,27 @@
+Інструкція: як завантажити сайт на GitHub Pages
+
+1) Створіть акаунт на https://github.com (якщо немає).
+2) Увійдіть та натисніть "New repository".
+   - Ім'я: наприклад `pilates-laguna`
+   - Visibility: Public (для роботи з GitHub Pages вистачить Public)
+   - Додайте README за бажанням — необов'язково.
+3) На локальному комп'ютері:
+   - Розпакуйте цей архів у папку.
+   - Відкрийте термінал у цій папці.
+   - Ініціалізуйте git:
+     ```
+     git init
+     git add .
+     git commit -m "Initial commit: pilates landing"
+     git branch -M main
+     git remote add origin https://github.com/USERNAME/pilates-laguna.git
+     git push -u origin main
+     ```
+   (замініть USERNAME на свій нікнейм GitHub)
+4) У GitHub → Settings → Pages:
+   - В розділі "Build and deployment" → Source оберіть branch `main` і папку `/ (root)`.
+   - Збережіть.
+   - Через кілька хвилин сайт буде доступний за адресою `https://USERNAME.github.io/pilates-laguna/`
+5) Google Analytics:
+   - Увійдіть в analytics.google.com, створіть ресурс і скопіюйте Measurement ID (G-XXXXXXXX).
+   - Замініть в index.html рядок `GA_MEASUREMENT_ID` на свій ідентифікатор.
